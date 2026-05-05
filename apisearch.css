@@ -1,0 +1,64 @@
+body{
+font-family: 'segeo UI', Arial, Sans-serif;
+max-width: 600px;
+margin: 50px auto;
+padding:0 20px;
+background-color: #f0f2f5;
+color: #333;
+}
+
+.search-box {
+background: white;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+text-align: center;
+}
+
+.input-group {
+	margin: 20px 0;
+	display:flex;
+	gap: 10px;
+}
+
+input {
+	flex: 1;
+	padding: 12;
+	border: 2px solid #ddd;
+	border-radius: 8px;
+	font-size: 16px;
+}
+
+button {
+	padding: 12px 24px;
+	background-color:#007bff;
+	color: white;
+	border:none;
+	border-radius: 8px;
+	cursor:pointer;
+	font-weight: bold;
+}
+
+button:hover {
+	background-color:#0056b3
+}
+#apisearchstatus {
+	font-size: 0.9rem;
+	color:#666;
+	margin-top: 10px;
+}
+
+.weather-card {
+	background: linear-gradient (135deg,#007bff,#00c6ff);
+	color:white;
+	padding:30px;
+	border-radius: 15px;
+	margin-top: 25px;
+	text-align: center;
+	box-shadow: 0 10px 20px rgba(0,123,255,0.2);
+}
+
+.temp{
+	font-size: 4rem;
+	font-weight: bold;
+}
